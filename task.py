@@ -1,6 +1,6 @@
 print("welcome to treasure island")
 print("your mission is to find the treasure")
-choice1=input("you entered in a cave with way , where do you want to go type 'left' to left and type 'right' to right\n '")
+choice1=input("you entered in a cave with 2 way , where do you want to go type 'left' to left and type 'right' to right\n '")
 if choice1 == "left":
     choice2= input("you have come into a river, there's boat waiting for you or you can swim, 'boat' or 'swim'\n  ") .lower()
     if choice2== "boat":
